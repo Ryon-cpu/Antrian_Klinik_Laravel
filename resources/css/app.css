@@ -1,0 +1,387 @@
+@import 'tailwindcss';
+
+.staff-theme {
+    color-scheme: light;
+}
+
+.staff-theme [class~="bg-[#0C1B33]"] {
+    background-color: #EEF2FF;
+}
+
+.staff-theme [class~="bg-[#16294A]"] {
+    background-color: #FFFFFF;
+}
+
+.staff-theme [class~="bg-[#8FB4E3]"] {
+    background-color: #1D39D8;
+}
+
+.staff-theme [class~="bg-[#8FB4E3]/10"],
+.staff-theme [class~="bg-[#8FB4E3]/15"] {
+    background-color: #E9EEFF;
+}
+
+.staff-theme [class~="bg-[#ECC8C2]/10"] {
+    background-color: #FEF2F2;
+}
+
+.staff-theme [class~="bg-[#0C1B33]/70"] {
+    background-color: rgb(16 24 63 / 32%);
+}
+
+.staff-theme [class~="text-[#0C1B33]"] {
+    color: #FFFFFF;
+}
+
+.staff-theme [class~="text-[#EEF1F6]"] {
+    color: #10183F;
+}
+
+.staff-theme [class~="text-[#8793A8]"] {
+    color: #66708D;
+}
+
+.staff-theme [class~="text-[#8FB4E3]"] {
+    color: #1D39D8;
+}
+
+.staff-theme [class~="text-[#ECC8C2]"] {
+    color: #B42318;
+}
+
+.staff-theme [class~="border-[#8793A8]/10"],
+.staff-theme [class~="border-[#8793A8]/20"] {
+    border-color: #E4E9F5;
+}
+
+.staff-theme [class~="border-[#8793A8]/30"] {
+    border-color: #DCE2F1;
+}
+
+.staff-theme [class~="border-[#8FB4E3]/40"] {
+    border-color: #B8C7FF;
+}
+
+.staff-theme [class~="border-[#ECC8C2]/40"],
+.staff-theme [class~="border-[#ECC8C2]/50"] {
+    border-color: #FECACA;
+}
+
+.staff-theme [class~="hover:bg-[#8FB4E3]/10"]:hover {
+    background-color: #E9EEFF;
+}
+
+.staff-theme [class~="hover:text-[#EEF1F6]"]:hover {
+    color: #1D39D8;
+}
+
+.staff-theme [class~="hover:border-[#8FB4E3]/40"]:hover,
+.staff-theme [class~="hover:border-[#8FB4E3]/60"]:hover {
+    border-color: #1D39D8;
+}
+
+.staff-theme [class~="hover:border-[#ECC8C2]/50"]:hover {
+    border-color: #B42318;
+}
+
+.staff-theme [class~="focus:border-[#8FB4E3]"]:focus {
+    border-color: #1D39D8;
+}
+
+@media (min-width: 1024px) {
+    .patient-portal {
+        padding-top: 88px;
+    }
+
+    .patient-portal main section[id] {
+        scroll-margin-top: 6rem;
+    }
+
+    .patient-portal #floating-navbar {
+        position: fixed;
+        top: 0.75rem;
+        left: 1rem;
+        width: min(calc(100% - 2rem), 80rem);
+        height: 76px;
+        max-width: none;
+        padding: 0;
+        transform: none;
+        border: 1px solid rgb(29 57 216 / 10%);
+        border-radius: 1rem;
+        box-shadow: 0 12px 40px rgb(29 57 216 / 10%);
+        transition:
+            width 300ms cubic-bezier(0.65, 0, 0.35, 1),
+            height 300ms cubic-bezier(0.65, 0, 0.35, 1),
+            top 300ms cubic-bezier(0.65, 0, 0.35, 1),
+            border-radius 300ms cubic-bezier(0.65, 0, 0.35, 1),
+            box-shadow 220ms ease,
+            border-color 220ms ease;
+    }
+
+    .patient-portal #floating-navbar > [data-navbar-content] {
+        width: 100%;
+        height: 100%;
+        max-width: none;
+        margin-right: 0;
+        margin-left: 0;
+        transition:
+            padding 300ms cubic-bezier(0.65, 0, 0.35, 1),
+            gap 300ms cubic-bezier(0.65, 0, 0.35, 1);
+    }
+
+    .patient-portal #floating-navbar [data-navbar-expanded],
+    .patient-portal #floating-navbar [data-navbar-brand-text] {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        visibility: visible;
+        transition:
+            opacity 160ms cubic-bezier(0.4, 0, 0.2, 1) 60ms,
+            transform 220ms cubic-bezier(0.65, 0, 0.35, 1) 30ms,
+            visibility 0s linear 0s;
+    }
+
+    .patient-portal #floating-navbar[data-shrunk="true"] {
+        display: flex;
+        right: auto;
+        width: 48px;
+        height: 48px;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        border-radius: 1rem;
+        box-shadow: 0 8px 24px rgb(29 57 216 / 18%);
+        transition:
+            width 300ms cubic-bezier(0.65, 0, 0.35, 1),
+            height 300ms cubic-bezier(0.65, 0, 0.35, 1),
+            top 300ms cubic-bezier(0.65, 0, 0.35, 1),
+            border-radius 300ms cubic-bezier(0.65, 0, 0.35, 1),
+            box-shadow 220ms ease,
+            border-color 220ms ease;
+    }
+
+    .patient-portal #floating-navbar[data-shrunk="true"] > [data-navbar-content] {
+        width: 48px;
+        height: 48px;
+        justify-content: center;
+        gap: 0;
+        padding: 0;
+    }
+
+    .patient-portal #floating-navbar[data-shrunk="true"] [data-navbar-expanded] {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        opacity: 0;
+        transform: translate(-50%, calc(-50% - 4px)) scale(0.98);
+        visibility: hidden;
+        pointer-events: none;
+        transition:
+            opacity 140ms cubic-bezier(0.4, 0, 0.2, 1),
+            transform 180ms cubic-bezier(0.65, 0, 0.35, 1),
+            visibility 0s linear 180ms;
+    }
+
+    .patient-portal #floating-navbar[data-shrunk="true"] [data-navbar-brand-text] {
+        position: absolute;
+        top: 50%;
+        left: 100%;
+        opacity: 0;
+        transform: translateY(calc(-50% - 4px)) scale(0.98);
+        visibility: hidden;
+        pointer-events: none;
+        transition:
+            opacity 140ms cubic-bezier(0.4, 0, 0.2, 1),
+            transform 180ms cubic-bezier(0.65, 0, 0.35, 1),
+            visibility 0s linear 180ms;
+    }
+
+    .patient-portal #floating-navbar[data-shrunk="true"] [data-navbar-brand] {
+        width: 48px;
+        height: 48px;
+        justify-content: center;
+        gap: 0;
+    }
+}
+
+.app-toast-stack {
+    position: fixed;
+    top: 1.5rem;
+    right: 1.5rem;
+    z-index: 9999;
+    width: min(22.5rem, calc(100vw - 3rem));
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    pointer-events: auto;
+    transition: height 300ms ease;
+}
+
+.app-toast {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    opacity: 0;
+    transform: translateY(var(--toast-offset, 0)) scale(var(--toast-scale, 1));
+    transform-origin: top right;
+    transition: transform 300ms ease, opacity 250ms ease;
+}
+
+.app-toast.is-visible {
+    opacity: 1;
+}
+
+.app-toast.is-leaving {
+    opacity: 0;
+    transform: translateY(calc(var(--toast-offset, 0px) - 12px)) scale(0.98);
+}
+
+.app-toast-card {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.625rem;
+    width: 100%;
+    padding: 1rem 2.5rem 1rem 1rem;
+    border: 1px solid #E5E7EB;
+    border-radius: 0.75rem;
+    background: #FFFFFF;
+    box-shadow: 0 5px 15px -3px rgb(0 0 0 / 8%);
+    color: #1F2937;
+}
+
+.app-toast-icon {
+    display: inline-flex;
+    flex: 0 0 18px;
+    width: 18px;
+    height: 18px;
+    margin-top: 1px;
+    color: #475569;
+}
+
+.app-toast-icon svg,
+.app-toast-close svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.app-toast--success .app-toast-icon {
+    color: #16A34A;
+}
+
+.app-toast--info .app-toast-icon {
+    color: #2563EB;
+}
+
+.app-toast--warning .app-toast-icon {
+    color: #EA580C;
+}
+
+.app-toast--danger .app-toast-icon {
+    color: #DC2626;
+}
+
+.app-toast-content {
+    min-width: 0;
+    flex: 1;
+}
+
+.app-toast-title {
+    margin: 0;
+    color: #1F2937;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.app-toast-description {
+    margin: 0.375rem 0 0;
+    color: #6B7280;
+    font-size: 0.75rem;
+    line-height: 1.4;
+}
+
+.app-toast-close {
+    position: absolute;
+    top: 0.625rem;
+    right: 0.625rem;
+    display: grid;
+    width: 1.5rem;
+    height: 1.5rem;
+    place-items: center;
+    padding: 0.375rem;
+    border: 0;
+    border-radius: 9999px;
+    background: transparent;
+    color: #9CA3AF;
+    cursor: pointer;
+    transition: background-color 150ms ease, color 150ms ease;
+}
+
+.app-toast-close:hover {
+    background: #F3F4F6;
+    color: #4B5563;
+}
+
+.app-toast-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.875rem;
+}
+
+.app-toast-action {
+    min-height: 2rem;
+    padding: 0.375rem 0.625rem;
+    border: 1px solid #D1D5DB;
+    border-radius: 0.375rem;
+    background: #FFFFFF;
+    color: #374151;
+    font: inherit;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.app-toast-action:hover {
+    background: #F9FAFB;
+}
+
+.app-toast-action--danger {
+    border-color: #DC2626;
+    background: #DC2626;
+    color: #FFFFFF;
+}
+
+.app-toast-action--danger:hover {
+    background: #B91C1C;
+}
+
+.app-toast-action:disabled {
+    cursor: wait;
+    opacity: 0.6;
+}
+
+@media (max-width: 640px) {
+    .app-toast-stack {
+        top: 0.75rem;
+        right: 0.75rem;
+        width: calc(100vw - 1.5rem);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .app-toast-stack,
+    .app-toast-close {
+        transition: none;
+    }
+
+    .app-toast {
+        transition: opacity 250ms ease;
+    }
+
+    .app-toast.is-leaving {
+        transform: translateY(var(--toast-offset, 0px)) scale(1);
+    }
+}
